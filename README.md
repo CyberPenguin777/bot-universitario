@@ -2,6 +2,10 @@
 
 Un estudiante puede consultar en Telegram qué documentos le faltan para avanzar en un trámite. El bot organiza los requisitos por etapas y guarda el progreso en MySQL. Atiende consultas sobre servicio social y residencia profesional, además del proceso de titulación.
 
+![Menú de trámites del bot](capturas/vista.png)
+
+Vista local de las opciones que genera el bot. La presentación en Telegram depende del dispositivo.
+
 ## Cómo reproducir la práctica
 
 1. Instala Python 3.11 y MySQL 8. Ejecuta `python3 -m pip install -r requirements.txt`.
