@@ -8,7 +8,7 @@ Crea un servicio MySQL. En una instancia nueva, importa [database.sql](database.
 
 ## Configurar el servicio
 
-Conecta el repositorio y selecciona `/bot-universitario` como directorio de trabajo. Configura el inicio con `python main.py` según [railway.json](railway.json).
+Conecta el repositorio y deja **Root Directory** en la raíz del repositorio, donde se encuentran `main.py` y `requirements.txt`. Railway ejecuta `python main.py` según [railway.json](railway.json).
 
 En el panel de variables del bot, asigna el token de BotFather a `TOKEN`. Usa la dirección interna de MySQL en el puerto 3306 y completa los datos de conexión. Puedes vincular las variables del servicio de base de datos desde el panel.
 
